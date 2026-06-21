@@ -19,7 +19,7 @@ PAGE=1
 command -v jq >/dev/null 2>&1 || { echo "jq is required"; exit 1; }
 command -v curl >/dev/null 2>&1 || { echo "curl is required"; exit 1; }
 
-# Optional: print CSV header
+# Optional: print CSV header YUP
 # echo 'id,name,created_on,modified_on,paused,plan.name,plan.price'
 
 while :; do
