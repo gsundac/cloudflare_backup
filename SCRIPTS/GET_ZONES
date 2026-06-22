@@ -3,8 +3,8 @@ set -euo pipefail
 
 # Read credentials from environment variables for safety:
 #   export API_EMAIL="your-email@example.com"
-#   export API_KEY="your-global-api-key"    # Prefer a scoped API token instead
-# Or use a bearer token:
+#   export API_KEY="your-global-api-key"    
+#   Prefer a scoped API token instead or use a bearer token:
 #   export API_TOKEN="your-scoped-api-token"
 
 : "${API_EMAIL:?Set API_EMAIL}"
